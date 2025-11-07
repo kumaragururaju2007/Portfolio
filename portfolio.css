@@ -1,0 +1,185 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Poppins', sans-serif;
+}
+nav{
+    padding: 20px;
+    background-color: whitesmoke;
+    color:black; 
+    position:sticky;
+}
+h1,ul,li,h3{
+    display: inline;
+}
+ul{
+    margin-left: 60%;
+}
+li{
+    color: black;
+    margin-left: 20px;
+}
+li a{
+    text-decoration: none;
+    color: black;
+}
+.moon:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+li:hover{
+    text-decoration: underline;
+}
+.button2{
+    display: inline-block;
+    background-color: blue;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 50px;
+    text-decoration: none;
+}
+
+nav h1{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.intro{
+    margin-top: 100px;
+    text-align: center;
+    font-size: larger;
+    margin-left: -20%;
+
+}
+
+.button{
+    border-radius: 30%;
+
+}
+.image{
+    width: 300px;
+    margin-left: 70%;
+    height: auto;
+    margin-top: -400px;
+    border-style: solid;
+    border-radius: 100%;
+    box-sizing: 4px;
+    border-color: #3498db;
+
+}
+.main{
+    text-align: center;
+}
+.about_me{
+    text-align: center;
+    background-color: rgb(224, 221, 221);
+    width: 700px;
+    margin-left: 18%;
+    margin: auto;
+    height: 300px;
+    padding: 150px;
+    padding-left: 200px;
+    font-size: 20px;
+    
+}
+.box{
+    text-align: center;
+    border-color: black;
+    border-radius: 10%;
+    box-shadow: 5px 5px 5px ;
+    height: 75px;
+    width: 250px;
+    margin:20px;
+    display: inline-block;
+    transition: background-color 0.5s ease, transform 0.5s ease;
+
+}
+
+.my_skill{
+    margin-top: 80px;
+    text-align: center;
+    
+}
+.boxes{
+    margin-top: 20px;
+    
+}
+.my_project{
+    margin-top: 80px;
+    background-color: rgb(224, 221, 221); 
+    text-align: center;
+    height: 500px;
+    width: 1500px;
+    padding: 20px;
+    nav-left: 25px;
+    margin: auto;
+}
+.project1{
+
+    background-color: #fdfdfd;
+    height: 350px;
+    width: 350px;
+    border-color: black;
+    display: inline-block;
+    border-radius: 10%;
+    margin-top: 10px;
+    padding: 20px;
+    box-shadow: 0 6px 18px;
+    vertical-align: top;
+    margin: auto;
+    margin-left: 30px;
+    transition: background-color 0.5s ease, transform 0.5s ease;
+
+    
+}
+.project1 h1{
+    color: blue;
+
+}
+.live{
+    display: inline-block;
+    background-color: #3498db;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 25px;
+}
+.get{
+    text-align: center;
+    margin-top: 80px;
+    background-color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    line-height: 50px;
+}
+.contact{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.button1{
+    border-style: solid;
+    border-radius: 30px;
+    font-size: 20px;
+    border-color: #e0e0e0;
+    padding: 15px 25px;
+    display: inline;
+    text-align: center;
+}
+
+.button1 a{
+    text-decoration: none;
+    color:#3498db;
+}
+.footer{
+   margin-top: 80px;
+    background-color: #f5f5f5;
+    color: #333333;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+    border-top: 1px solid 
+}
+.project1:hover,.box:hover{
+    transform: translateY(-5px);
+}
